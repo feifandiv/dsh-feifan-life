@@ -1,5 +1,5 @@
 /*!
- * @fanfan4589/dsh-feifan-life 0.3.0 — 非凡人生 for DeepSeek Harness
+ * @fanfan4589/dsh-feifan-life 0.3.1 — 非凡人生 for DeepSeek Harness
  * Plugin UI ported from the user's Obsidian plugin 非凡人生 (command-center).
  * Original UI: GPL-3.0-only, (c) 非凡. Obsidian API shim: same license.
  */
@@ -436,7 +436,6 @@ var ICONS = {
   "copy": [["rect", { "width": "14", "height": "14", "x": "8", "y": "8", "rx": "2", "ry": "2" }], ["path", { "d": "M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" }]],
   "ellipsis": [["circle", { "cx": "12", "cy": "12", "r": "1" }], ["circle", { "cx": "19", "cy": "12", "r": "1" }], ["circle", { "cx": "5", "cy": "12", "r": "1" }]],
   "expand": [["path", { "d": "m15 15 6 6" }], ["path", { "d": "m15 9 6-6" }], ["path", { "d": "M21 16v5h-5" }], ["path", { "d": "M21 8V3h-5" }], ["path", { "d": "M3 16v5h5" }], ["path", { "d": "m3 21 6-6" }], ["path", { "d": "M3 8V3h5" }], ["path", { "d": "M9 9 3 3" }]],
-  "external-link": [["path", { "d": "M15 3h6v6" }], ["path", { "d": "M10 14 21 3" }], ["path", { "d": "M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" }]],
   "file": [["path", { "d": "M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" }], ["path", { "d": "M14 2v5a1 1 0 0 0 1 1h5" }]],
   "file-text": [["path", { "d": "M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" }], ["path", { "d": "M14 2v5a1 1 0 0 0 1 1h5" }], ["path", { "d": "M10 9H8" }], ["path", { "d": "M16 13H8" }], ["path", { "d": "M16 17H8" }]],
   "flame": [["path", { "d": "M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" }]],
@@ -457,7 +456,6 @@ var ICONS = {
   "menu": [["path", { "d": "M4 5h16" }], ["path", { "d": "M4 12h16" }], ["path", { "d": "M4 19h16" }]],
   "milestone": [["path", { "d": "M12 13v8" }], ["path", { "d": "M12 3v3" }], ["path", { "d": "M18.172 6a2 2 0 0 1 1.414.586l2.06 2.06a1.207 1.207 0 0 1 0 1.708l-2.06 2.06a2 2 0 0 1-1.414.586H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z" }]],
   "minimize-2": [["path", { "d": "m14 10 7-7" }], ["path", { "d": "M20 10h-6V4" }], ["path", { "d": "m3 21 7-7" }], ["path", { "d": "M4 14h6v6" }]],
-  "minus": [["path", { "d": "M5 12h14" }]],
   "move": [["path", { "d": "M12 2v20" }], ["path", { "d": "m15 19-3 3-3-3" }], ["path", { "d": "m19 9 3 3-3 3" }], ["path", { "d": "M2 12h20" }], ["path", { "d": "m5 9-3 3 3 3" }], ["path", { "d": "m9 5 3-3 3 3" }]],
   "option": [["path", { "d": "M3 3h6l6 18h6" }], ["path", { "d": "M14 3h7" }]],
   "pencil": [["path", { "d": "M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" }], ["path", { "d": "m15 5 4 4" }]],
@@ -465,7 +463,6 @@ var ICONS = {
   "refresh-cw": [["path", { "d": "M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" }], ["path", { "d": "M21 3v5h-5" }], ["path", { "d": "M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" }], ["path", { "d": "M8 16H3v5" }]],
   "scroll": [["path", { "d": "M19 17V5a2 2 0 0 0-2-2H4" }], ["path", { "d": "M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" }]],
   "search": [["path", { "d": "m21 21-4.34-4.34" }], ["circle", { "cx": "11", "cy": "11", "r": "8" }]],
-  "section": [["path", { "d": "M16 5a4 3 0 0 0-8 0c0 4 8 3 8 7a4 3 0 0 1-8 0" }], ["path", { "d": "M8 19a4 3 0 0 0 8 0c0-4-8-3-8-7a4 3 0 0 1 8 0" }]],
   "settings": [["path", { "d": "M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" }], ["circle", { "cx": "12", "cy": "12", "r": "3" }]],
   "shopping-bag": [["path", { "d": "M16 10a4 4 0 0 1-8 0" }], ["path", { "d": "M3.103 6.034h17.794" }], ["path", { "d": "M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z" }]],
   "sparkles": [["path", { "d": "M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" }], ["path", { "d": "M20 2v4" }], ["path", { "d": "M22 4h-4" }], ["circle", { "cx": "4", "cy": "20", "r": "2" }]],
@@ -2208,53 +2205,6 @@ var PORT_CSS = `/*
 .ff-ui .ff-select-option { white-space: nowrap; overflow-wrap: normal; }
 #fl-overlay .ll-filterbar .ff-select,
 #fl-overlay .ll-sortbar .ff-select { width: max-content; }
-
-/* Compact desktop reminder. Shared host tokens keep it part of \u975E\u51E1\u4EBA\u751F. */
-.fl-focus-root { pointer-events:none; font-family:var(--ff-font,-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif); }
-.fl-focus-root button { appearance:none; font-family:inherit; -webkit-app-region:no-drag; box-shadow:none; text-transform:none; letter-spacing:normal; }
-.fl-focus-root button:focus-visible,.fl-pip-body button:focus-visible { outline:2px solid var(--ff-focus,#c96442); outline-offset:1px; }
-.fl-focus-root .fl-focus-ball { position:fixed; width:44px; height:44px; box-sizing:border-box; display:flex; flex-direction:column; gap:0; align-items:center; justify-content:center; padding:4px; border:1px solid var(--ff-border,#e5e2d9); border-radius:14px; pointer-events:auto; touch-action:none; user-select:none; -webkit-user-select:none; cursor:grab; background:var(--ff-surface,#fff); color:var(--ff-text,#1f1e1b); box-shadow:0 3px 12px #00000012; }
-.fl-focus-ball > * { pointer-events:none; }
-.fl-focus-ball svg { color:var(--ff-selection,#c96442); width:16px; height:16px; }
-.fl-focus-root .fl-focus-ball:hover { background:var(--ff-surface-subtle,#f0eee6); }
-.fl-focus-root .fl-focus-ball.is-dragging { cursor:grabbing; box-shadow:0 5px 16px #0002; }
-.fl-focus-ball__num { font-size:10px; line-height:14px; font-weight:600; font-variant-numeric:tabular-nums; }
-.fl-focus-card { position:fixed; width:280px; max-width:calc(100vw - 16px); max-height:min(360px,calc(100dvh - 16px)); display:flex; flex-direction:column; box-sizing:border-box; pointer-events:auto; color:var(--ff-text,#1f1e1b); background:var(--ff-surface,#fff); border:1px solid var(--ff-border,#e5e2d9); border-radius:12px; box-shadow:0 5px 20px #00000014,0 1px 3px #00000008; overflow:hidden; -webkit-app-region:no-drag; }
-.fl-focus-card__head { display:flex; align-items:center; gap:5px; padding:7px 8px 7px 12px; min-height:40px; box-sizing:border-box; flex-shrink:0; border-bottom:1px solid color-mix(in srgb,var(--ff-border) 65%,transparent); }
-.fl-focus-card__mark { display:flex; align-items:center; margin-right:1px; color:var(--ff-selection,#c96442); }
-.fl-focus-card__title { font-size:12px; font-weight:600; line-height:18px; white-space:nowrap; }
-.fl-focus-card__num { flex:1; font-size:10px; color:var(--ff-text-secondary,#6b6a63); font-variant-numeric:tabular-nums; white-space:nowrap; }
-.fl-focus-card__summary { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
-.fl-focus-card.is-selecting .fl-focus-card__summary { position:static; width:auto; height:auto; clip-path:none; white-space:normal; padding:7px 12px 0; font-size:11px; line-height:16px; color:var(--ff-text-secondary,#6b6a63); }
-.fl-focus-root .fl-focus-card__btn,.fl-focus-root .fl-focus-card__iconbtn { display:inline-flex; align-items:center; justify-content:center; min-height:24px; height:24px; min-width:24px; box-sizing:border-box; flex-shrink:0; cursor:pointer; border:0; border-radius:5px; margin:0; padding:0 4px; font-size:11px; line-height:1; color:var(--ff-text-secondary,#6b6a63); background:transparent; }
-.fl-focus-root .fl-focus-card__btn { font-size:11px; }
-.fl-focus-root .fl-focus-card__iconbtn { width:24px; padding:0; }
-.fl-focus-card__iconbtn svg { width:14px; height:14px; }
-.fl-focus-root .fl-focus-card__btn:hover,.fl-focus-root .fl-focus-card__iconbtn:hover { color:var(--ff-text); background:var(--ff-surface-subtle,#f0eee6); }
-.fl-focus-root .fl-focus-card__iconbtn:disabled { opacity:.5; cursor:progress; }
-.fl-focus-card__list,.fl-pip-list { min-height:0; overflow:auto; overscroll-behavior:contain; scrollbar-width:thin; padding:5px 10px 7px; display:flex; flex-direction:column; gap:0; }
-.fl-focus-card__empty { padding:18px 6px; color:var(--ff-text-secondary,#6b6a63); text-align:center; font-size:12px; }
-.fl-focus-group { flex-shrink:0; padding:4px 0; }
-.fl-focus-group + .fl-focus-group { border-top:1px solid color-mix(in srgb,var(--ff-border) 65%,transparent); }
-.fl-focus-group__head { display:flex; align-items:center; gap:6px; padding:0 2px; min-height:28px; }
-.fl-focus-group__head > .fl-focus-row { padding:0; flex:1; min-width:0; }
-.fl-focus-group__children { margin:0 2px 2px 8px; border-left:1px solid var(--ff-border,#e5e2d9); padding-left:9px; }
-.fl-focus-row { display:flex; align-items:center; gap:6px; padding:0; min-height:27px; box-sizing:border-box; }
-.fl-focus-root .fl-focus-row__name { display:block; flex:1; min-width:0; min-height:26px; height:auto; margin:0; border:0; border-radius:4px; background:transparent; box-shadow:none; color:inherit; font-family:inherit; font-size:13px; font-weight:500; line-height:19px; text-align:left; padding:3px 2px; cursor:pointer; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-.fl-focus-group__children .fl-focus-row__name { font-size:12px; font-weight:400; color:var(--ff-text-secondary,#6b6a63); }
-.fl-focus-root .fl-focus-row__name:hover { background:var(--ff-surface-subtle,#f0eee6); color:var(--ff-text); }
-.fl-focus-row__prog { flex-shrink:0; max-width:72px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:var(--ff-text-secondary,#6b6a63); font-size:10px; font-variant-numeric:tabular-nums; }
-.fl-focus-row__pri { flex-shrink:0; font-size:9px; line-height:16px; font-weight:500; padding:0 4px; border-radius:4px; color:var(--ff-text-secondary,#6b6a63); }
-.fl-focus-row__pri.pri-p0 { color:var(--ff-danger,#c64e45); background:var(--ff-danger-soft,#c64e4510); }
-.fl-focus-row__pri.pri-p1 { color:var(--ff-warning,#b78033); }
-.fl-focus-root .fl-pick-toggle { flex-shrink:0; display:grid; place-items:center; width:22px; min-width:22px; height:22px; min-height:22px; margin:0; padding:0; border:1px solid var(--ff-border-control,#d8d4c9); border-radius:5px; background:transparent; color:inherit; font-size:12px; cursor:pointer; }
-.fl-focus-root .fl-pick-toggle[aria-checked="true"] { background:var(--ff-action,#1f1e1b); border-color:var(--ff-action,#1f1e1b); color:var(--ff-on-action,#fff); }
-.fl-focus-error { display:flex; align-items:center; gap:6px; padding:8px 12px; font-size:11px; color:var(--ff-danger,#c64e45); border-bottom:1px solid var(--ff-border,#e5e2d9); }
-.fl-focus-error span { flex:1; overflow-wrap:anywhere; }
-.fl-pip-body { margin:0; color:var(--ff-text,#1f1e1b); background:var(--ff-surface,#fff); font:13px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif; }
-.fl-pip-title { padding:9px 12px; font-size:12px; font-weight:600; border-bottom:1px solid var(--ff-border,#e5e2d9); }
-.fl-pip-body .fl-focus-row__name { flex:1; min-width:0; border:0; border-radius:4px; background:transparent; color:inherit; text-align:left; font:inherit; padding:3px 2px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; cursor:pointer; }
-@media (prefers-reduced-motion:no-preference) { .fl-focus-ball { transition:background .12s,box-shadow .12s; } }
 `;
 
 // shim/obsidian.ts
@@ -11992,664 +11942,6 @@ var CommandCenterPlugin = class extends Plugin {
   }
 };
 
-// shim/focus-model.ts
-var pinKeyOf = (pin) => JSON.stringify([pin.taskId, pin.subtaskId ?? null]);
-var legacyPinKeyOf = (pin) => pin.subtaskId ? pin.taskId + "::" + pin.subtaskId : pin.taskId;
-var entryDone = (entry) => taskIsDone(entry.task) || !!(entry.subtask && subtaskComplete(entry.subtask));
-function pendingEntries(pins, tasks, projects, date) {
-  const byId = new Map(tasks.map((task) => [task.id, task]));
-  const order = new Map(projects.map((p, i) => [p.id, i]));
-  const seen = /* @__PURE__ */ new Set();
-  const taskOrder = /* @__PURE__ */ new Map();
-  const result = [];
-  pins.forEach((pin, index) => {
-    if (pin.date !== date) return;
-    if (!taskOrder.has(pin.taskId)) taskOrder.set(pin.taskId, index);
-    const key = pinKeyOf(pin);
-    if (seen.has(key)) return;
-    seen.add(key);
-    const task = byId.get(pin.taskId);
-    if (!task || task.archived) return;
-    const subtask = pin.subtaskId ? taskSubtasks(task).find((s) => s.id === pin.subtaskId) : void 0;
-    if (pin.subtaskId && !subtask) return;
-    const entry = { pin, task, subtask, index };
-    if (!entryDone(entry)) result.push(entry);
-  });
-  return result.sort((a, b) => {
-    const project = (id) => id ? order.get(id) ?? Number.MAX_SAFE_INTEGER - 1 : Number.MAX_SAFE_INTEGER;
-    return project(a.task.projectId) - project(b.task.projectId) || PRIORITIES.indexOf(a.task.priority) - PRIORITIES.indexOf(b.task.priority) || (a.task.id === b.task.id ? Number(!!a.subtask) - Number(!!b.subtask) || a.index - b.index : taskOrder.get(a.task.id) - taskOrder.get(b.task.id));
-  });
-}
-function selectEntries(all, picks) {
-  if (picks === null) return all;
-  const keys = new Set(picks);
-  return all.filter((entry) => keys.has(pinKeyOf(entry.pin)) || keys.has(legacyPinKeyOf(entry.pin)));
-}
-function groupEntries(entries) {
-  const groups = /* @__PURE__ */ new Map();
-  for (const entry of entries) {
-    let group = groups.get(entry.task.id);
-    if (!group) {
-      group = { task: entry.task, children: [] };
-      groups.set(entry.task.id, group);
-    }
-    if (entry.subtask) group.children.push(entry);
-    else group.parent = entry;
-  }
-  return [...groups.values()];
-}
-
-// shim/focus-bar.ts
-var COLLAPSE_KEY = "fl.focusbar.collapsed";
-var DOCK_KEY = "fl.focusball.dock";
-var PICKS_PREFIX = "fl.focusbar.picks.";
-var API = "/dsh-feifan-life/api/focus-window";
-var BALL_SIZE = 44;
-var MARGIN = 8;
-var localDateKey2 = () => {
-  const d = /* @__PURE__ */ new Date();
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-};
-var clamp = (n, min, max) => Math.max(min, Math.min(n, Math.max(min, max)));
-function onPress(el2, action) {
-  let down = null;
-  let pointerClick = false;
-  el2.addEventListener("pointerdown", (e) => {
-    if (e.button === 0) {
-      down = { id: e.pointerId, x: e.clientX, y: e.clientY };
-      pointerClick = false;
-    }
-  });
-  el2.addEventListener("pointercancel", () => {
-    down = null;
-    pointerClick = true;
-  });
-  el2.addEventListener("pointerup", (e) => {
-    const start = down;
-    down = null;
-    if (!start || e.pointerId !== start.id || e.button !== 0) return;
-    pointerClick = true;
-    if (Math.hypot(e.clientX - start.x, e.clientY - start.y) <= 6) {
-      e.stopPropagation();
-      action(e);
-    }
-  });
-  el2.addEventListener("keydown", (e) => {
-    if (e.key === "Enter" || e.key === " ") {
-      e.preventDefault();
-      e.stopPropagation();
-      action(e);
-    }
-  }, true);
-  el2.addEventListener("click", (e) => {
-    e.stopPropagation();
-    if (e.detail > 0 && pointerClick) {
-      pointerClick = false;
-      return;
-    }
-    action(e);
-  }, true);
-}
-function mountFocusBar(host, deps) {
-  const root = document.createElement("div");
-  root.className = "fl-focus-root";
-  host.appendChild(root);
-  let disposed = false;
-  let detachTheme = null;
-  const unsubs = [];
-  let selecting = false;
-  let collapsed = readStorage(COLLAPSE_KEY) !== "0";
-  let dock = loadDock();
-  let cancelDrag = null;
-  let dragging = false;
-  let renderAfterDrag = false;
-  let positionFrame = 0;
-  let nativeOpen = false;
-  let nativeBusy = false;
-  let nativeError = "";
-  let nativeSupported = false;
-  let pipWindow = null;
-  let detachPipTheme = null;
-  let pollTimer = 0;
-  let minuteTimer = 0;
-  let nativeRevision = -1;
-  let snapshotVersion = "";
-  let polling = false;
-  let syncing = false;
-  let syncAgain = false;
-  const requests = new AbortController();
-  function readStorage(key) {
-    try {
-      return localStorage.getItem(key);
-    } catch {
-      return null;
-    }
-  }
-  function writeStorage(key, value) {
-    try {
-      localStorage.setItem(key, value);
-    } catch {
-    }
-  }
-  function loadDock() {
-    try {
-      const raw = JSON.parse(readStorage(DOCK_KEY) ?? "null");
-      if (raw && ["left", "right", "top", "bottom"].includes(raw.edge) && Number.isFinite(raw.offset)) return raw;
-    } catch {
-    }
-    return { edge: "right", offset: Math.round(window.innerHeight * 0.38) };
-  }
-  function loadPicks() {
-    try {
-      const raw = readStorage(PICKS_PREFIX + localDateKey2());
-      if (raw === null) return null;
-      const value = JSON.parse(raw);
-      return Array.isArray(value) ? value.filter((k) => typeof k === "string") : null;
-    } catch {
-      return null;
-    }
-  }
-  let pickDay = localDateKey2();
-  let picks = loadPicks();
-  function savePicks(value) {
-    picks = value;
-    writeStorage(PICKS_PREFIX + localDateKey2(), JSON.stringify(value));
-  }
-  function setCollapsed(value) {
-    collapsed = value;
-    selecting = false;
-    writeStorage(COLLAPSE_KEY, value ? "1" : "0");
-    render();
-  }
-  function todayEntries() {
-    const plugin = deps.getPlugin();
-    if (!plugin) return [];
-    return pendingEntries(
-      plugin.stores.root.data.cmd.focusPins ?? [],
-      plugin.stores.kanban.getTasks() ?? [],
-      plugin.stores.kanban.getProjects() ?? [],
-      localDateKey2()
-    );
-  }
-  function shownEntries(all) {
-    return selectEntries(all, picks);
-  }
-  function countLabel(entries) {
-    return deps.t("focusRemaining").replace("{n}", String(entries.length));
-  }
-  function groupLabel(entries) {
-    return deps.t("focusGroupCount").replace("{n}", String(groupEntries(entries).length));
-  }
-  function ballPosition() {
-    const w = window.innerWidth, h = window.innerHeight;
-    const vertical = dock.edge === "left" || dock.edge === "right";
-    const offset = clamp(dock.offset, MARGIN, (vertical ? h : w) - BALL_SIZE - MARGIN);
-    switch (dock.edge) {
-      case "left":
-        return { left: MARGIN, top: offset };
-      case "right":
-        return { left: Math.max(MARGIN, w - BALL_SIZE - MARGIN), top: offset };
-      case "top":
-        return { left: offset, top: MARGIN };
-      case "bottom":
-        return { left: offset, top: Math.max(MARGIN, h - BALL_SIZE - MARGIN) };
-    }
-  }
-  function attachDrag(ball) {
-    let pointer = null;
-    let startX = 0, startY = 0, left = 0, top = 0, moved = false;
-    let suppressClick = false;
-    function cleanup() {
-      document.removeEventListener("pointermove", move, true);
-      document.removeEventListener("pointerup", up, true);
-      document.removeEventListener("pointercancel", cancel, true);
-      window.removeEventListener("blur", cancel);
-      if (pointer !== null && ball.hasPointerCapture?.(pointer)) ball.releasePointerCapture(pointer);
-      pointer = null;
-      dragging = false;
-      ball.classList.remove("is-dragging");
-    }
-    function move(e) {
-      if (e.pointerId !== pointer) return;
-      const dx = e.clientX - startX, dy = e.clientY - startY;
-      moved || (moved = Math.hypot(dx, dy) > 6);
-      if (!moved) return;
-      e.preventDefault();
-      ball.classList.add("is-dragging");
-      ball.style.left = clamp(left + dx, 0, window.innerWidth - BALL_SIZE) + "px";
-      ball.style.top = clamp(top + dy, 0, window.innerHeight - BALL_SIZE) + "px";
-    }
-    function cancel() {
-      suppressClick = true;
-      cleanup();
-      if (renderAfterDrag) render();
-    }
-    function up(e) {
-      if (e.pointerId !== pointer) return;
-      moved || (moved = Math.hypot(e.clientX - startX, e.clientY - startY) > 6);
-      suppressClick = true;
-      e.stopPropagation();
-      const rect = ball.getBoundingClientRect();
-      cleanup();
-      if (!moved) {
-        setCollapsed(false);
-        return;
-      }
-      const cx = rect.left + BALL_SIZE / 2, cy = rect.top + BALL_SIZE / 2;
-      const distances = [
-        { edge: "left", d: cx, offset: rect.top },
-        { edge: "right", d: window.innerWidth - cx, offset: rect.top },
-        { edge: "top", d: cy, offset: rect.left },
-        { edge: "bottom", d: window.innerHeight - cy, offset: rect.left }
-      ].sort((a, b) => a.d - b.d);
-      dock = { edge: distances[0].edge, offset: Math.round(distances[0].offset) };
-      writeStorage(DOCK_KEY, JSON.stringify(dock));
-      render();
-    }
-    ball.addEventListener("pointerdown", (e) => {
-      if (e.button !== 0 || pointer !== null) return;
-      e.stopPropagation();
-      pointer = e.pointerId;
-      startX = e.clientX;
-      startY = e.clientY;
-      const rect = ball.getBoundingClientRect();
-      left = rect.left;
-      top = rect.top;
-      moved = false;
-      suppressClick = false;
-      dragging = true;
-      try {
-        ball.setPointerCapture(e.pointerId);
-      } catch {
-      }
-      document.addEventListener("pointermove", move, true);
-      document.addEventListener("pointerup", up, true);
-      document.addEventListener("pointercancel", cancel, true);
-      window.addEventListener("blur", cancel);
-    });
-    ball.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        e.stopPropagation();
-        setCollapsed(false);
-      }
-    }, true);
-    ball.addEventListener("click", (e) => {
-      e.stopPropagation();
-      if (e.detail > 0 && suppressClick) {
-        suppressClick = false;
-        return;
-      }
-      setCollapsed(false);
-    }, true);
-    cancelDrag = cleanup;
-  }
-  function iconButton2(parent, icon, label, action) {
-    const button = parent.createEl("button", { cls: "fl-focus-card__iconbtn", attr: { type: "button", title: label, "aria-label": label } });
-    button.appendChild(buildIcon(icon, 16));
-    onPress(button, action);
-    return button;
-  }
-  function render() {
-    if (disposed) return;
-    if (dragging) {
-      renderAfterDrag = true;
-      return;
-    }
-    renderAfterDrag = false;
-    if (!detachTheme && deps.getPlugin()) detachTheme = deps.getPlugin().theme.attach(root);
-    cancelDrag?.();
-    cancelDrag = null;
-    cancelAnimationFrame(positionFrame);
-    const scroll = root.querySelector(".fl-focus-card__list")?.scrollTop ?? 0;
-    root.empty();
-    if (!deps.getPlugin()) return;
-    const all = todayEntries(), shown = shownEntries(all);
-    if (collapsed) renderBall(shown);
-    else renderCard(all, shown);
-    const list = root.querySelector(".fl-focus-card__list");
-    if (list) list.scrollTop = scroll;
-    if (pipWindow && !pipWindow.closed) renderPip();
-    void syncNative();
-  }
-  function renderBall(shown) {
-    const ball = root.createEl("button", { cls: "fl-focus-ball", attr: {
-      type: "button",
-      title: `${deps.t("focusExpand")} \xB7 ${countLabel(shown)} \xB7 ${deps.t("focusDragHint")}`,
-      "aria-label": `${deps.t("focusExpand")} \xB7 ${countLabel(shown)}`,
-      "aria-expanded": "false"
-    } });
-    const pos = ballPosition();
-    ball.style.left = pos.left + "px";
-    ball.style.top = pos.top + "px";
-    ball.appendChild(buildIcon("target", 18));
-    ball.createSpan({ cls: "fl-focus-ball__num", text: String(shown.length) });
-    attachDrag(ball);
-  }
-  function renderCard(all, shown) {
-    const card = root.createDiv({ cls: "fl-focus-card" + (selecting ? " is-selecting" : ""), attr: { role: "region", "aria-label": deps.t("focusBar") } });
-    const head = card.createDiv({ cls: "fl-focus-card__head" });
-    head.createSpan({ cls: "fl-focus-card__mark", attr: { "aria-hidden": "true" } }).appendChild(buildIcon("target", 14));
-    head.createSpan({ cls: "fl-focus-card__title", text: selecting ? deps.t("focusPickTitle") : deps.t("focusBar") });
-    head.createSpan({ cls: "fl-focus-card__num", text: selecting ? `${shown.length}/${all.length}` : countLabel(shown) });
-    const pick = head.createEl("button", { cls: "fl-focus-card__btn", attr: { type: "button" }, text: selecting ? deps.t("focusPickDone") : deps.t("focusPick") });
-    onPress(pick, () => {
-      selecting = !selecting;
-      render();
-    });
-    if (!selecting) {
-      const pop = iconButton2(head, "external-link", deps.t("focusPopout"), () => void openPopout());
-      pop.disabled = nativeBusy;
-      pop.setAttribute("aria-busy", String(nativeBusy));
-    }
-    iconButton2(head, "minus", deps.t("focusCollapse"), () => setCollapsed(true));
-    card.createDiv({ cls: "fl-focus-card__summary", text: selecting ? deps.t("focusPickHint") : `${groupLabel(shown)} \xB7 ${deps.t("focusPreviewHint")}` });
-    if (nativeError) {
-      const error = card.createDiv({ cls: "fl-focus-error", attr: { role: "alert" } });
-      error.createSpan({ text: nativeError });
-      const retry = error.createEl("button", { cls: "fl-focus-card__btn", text: deps.t("focusRetry") });
-      onPress(retry, () => void openPopout());
-    }
-    const list = card.createDiv({ cls: "fl-focus-card__list" });
-    renderGroups(list, selecting ? all : shown, selecting);
-    positionFrame = requestAnimationFrame(() => positionCard(card));
-  }
-  function positionCard(card) {
-    if (!card.isConnected) return;
-    const pos = ballPosition(), rect = card.getBoundingClientRect();
-    const w = window.innerWidth, h = window.innerHeight;
-    const left = dock.edge === "right" ? w - rect.width - MARGIN : dock.edge === "left" ? MARGIN : pos.left + BALL_SIZE / 2 - rect.width / 2;
-    const top = dock.edge === "bottom" ? h - rect.height - MARGIN : dock.edge === "top" ? MARGIN : pos.top + BALL_SIZE / 2 - rect.height / 2;
-    card.style.left = clamp(left, MARGIN, w - rect.width - MARGIN) + "px";
-    card.style.top = clamp(top, MARGIN, h - rect.height - MARGIN) + "px";
-  }
-  function renderGroups(list, entries, choosing = false) {
-    if (!entries.length) {
-      list.createDiv({ cls: "fl-focus-card__empty", text: deps.t(picks !== null && todayEntries().length ? "focusNoneSelected" : "focusEmpty") });
-      return;
-    }
-    for (const group of groupEntries(entries)) {
-      const section = list.createEl("section", { cls: "fl-focus-group", attr: { "data-task-id": group.task.id, "aria-label": group.task.name } });
-      const header = section.createDiv({ cls: "fl-focus-group__head" });
-      if (group.parent) buildRow(header, group.parent, choosing, true);
-      else {
-        const name = header.createEl("button", { cls: "fl-focus-row__name is-parent-context", text: group.task.name, attr: { type: "button", title: group.task.name } });
-        onPress(name, () => deps.openTask(group.task.id));
-        addPriority(header, group);
-      }
-      if (group.children.length) {
-        const children = section.createDiv({ cls: "fl-focus-group__children" });
-        for (const entry of group.children) buildRow(children, entry, choosing, false);
-      }
-    }
-  }
-  function addPriority(parent, group) {
-    if (group.task.priority) parent.createSpan({ cls: "fl-focus-row__pri pri-" + group.task.priority.toLowerCase(), text: group.task.priority });
-  }
-  function buildRow(parent, entry, choosing, isParent) {
-    const row = parent.createDiv({ cls: "fl-focus-row" + (isParent ? " is-parent" : " is-sub"), attr: { "data-pin-key": pinKeyOf(entry.pin) } });
-    if (choosing) {
-      const on = selectEntries([entry], picks).length > 0;
-      const toggle = row.createEl("button", { cls: "fl-pick-toggle", text: on ? "\u2713" : "", attr: {
-        type: "button",
-        role: "checkbox",
-        "aria-checked": String(on),
-        "aria-label": `${deps.t(on ? "focusUnpick" : "focusPickOne")} \xB7 ${entry.subtask?.name ?? entry.task.name}`
-      } });
-      onPress(toggle, () => {
-        const keys = new Set(shownEntries(todayEntries()).map((item) => pinKeyOf(item.pin)));
-        const key = pinKeyOf(entry.pin);
-        if (keys.has(key)) keys.delete(key);
-        else keys.add(key);
-        savePicks([...keys]);
-        render();
-        const replacement = Array.from(root.querySelectorAll("[data-pin-key]")).find((el2) => el2.dataset.pinKey === key);
-        replacement?.querySelector(".fl-pick-toggle")?.focus();
-      });
-    }
-    const name = row.createEl("button", {
-      cls: "fl-focus-row__name",
-      text: entry.subtask?.name ?? entry.task.name,
-      attr: { type: "button", title: deps.t("focusOpenTask") + " \xB7 " + (entry.subtask?.name ?? entry.task.name) }
-    });
-    onPress(name, () => deps.openTask(entry.task.id, entry.pin.subtaskId));
-    if (isParent) addPriority(row, { task: entry.task, children: [] });
-    if (entry.subtask && entry.subtask.target > 0) row.createSpan({ cls: "fl-focus-row__prog", text: `${entry.subtask.current || 0}/${entry.subtask.target}${entry.subtask.unit ? " " + entry.subtask.unit : ""}` });
-  }
-  async function nativeRequest(op, payload = {}) {
-    const res = await fetch(API, {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({ op, ...payload }),
-      signal: requests.signal
-    });
-    const result = await res.json();
-    if (!res.ok || !result.ok) throw new Error(result.error ?? `HTTP ${res.status}`);
-    return result;
-  }
-  function snapshot() {
-    const shown = shownEntries(todayEntries());
-    const mode = deps.getPlugin()?.theme.effectiveMode ?? "light";
-    const probe = document.createElement("span");
-    probe.style.display = "none";
-    root.appendChild(probe);
-    const palette = {};
-    for (const [name, token] of Object.entries({
-      bg: "surface",
-      surface: "surface-subtle",
-      text: "text",
-      secondary: "text-secondary",
-      border: "border",
-      accent: "selection",
-      danger: "danger",
-      warning: "warning"
-    })) {
-      probe.style.color = `var(--ff-${token})`;
-      palette[name] = getComputedStyle(probe).color;
-    }
-    probe.remove();
-    return {
-      title: deps.t("focusBar"),
-      count: countLabel(shown),
-      summary: `${groupLabel(shown)} \xB7 ${deps.t("focusPreviewHint")}`,
-      empty: deps.t("focusEmpty"),
-      mode,
-      palette,
-      groups: groupEntries(shown).map((group) => ({
-        taskId: group.task.id,
-        name: group.task.name,
-        priority: group.task.priority,
-        parentPinned: !!group.parent,
-        children: group.children.map((entry) => ({
-          id: entry.subtask.id,
-          name: entry.subtask.name,
-          progress: entry.subtask.target > 0 ? `${entry.subtask.current || 0}/${entry.subtask.target}${entry.subtask.unit ? " " + entry.subtask.unit : ""}` : ""
-        }))
-      }))
-    };
-  }
-  async function syncNative() {
-    if (!nativeOpen || disposed) return;
-    if (syncing) {
-      syncAgain = true;
-      return;
-    }
-    const data = snapshot(), version = JSON.stringify(data);
-    if (version === snapshotVersion) return;
-    syncing = true;
-    try {
-      await nativeRequest("update", { snapshot: data });
-      snapshotVersion = version;
-    } catch (error) {
-      if (!disposed) {
-        nativeError = String(error.message);
-        nativeOpen = false;
-        render();
-      }
-    } finally {
-      syncing = false;
-      if (syncAgain) {
-        syncAgain = false;
-        void syncNative();
-      }
-    }
-  }
-  async function pollNative() {
-    if (disposed || polling || !nativeOpen && !nativeBusy) return;
-    polling = true;
-    try {
-      const state2 = await nativeRequest("status", { after: nativeRevision });
-      nativeOpen = state2.open;
-      for (const event of state2.events ?? []) {
-        if (event.type === "task") deps.openTask(event.taskId, event.subtaskId);
-      }
-      nativeRevision = state2.revision;
-      if (state2.error) {
-        nativeError = state2.error;
-        render();
-      }
-    } catch {
-    } finally {
-      polling = false;
-    }
-  }
-  async function openPopout() {
-    if (nativeBusy || disposed) return;
-    nativeBusy = true;
-    nativeError = "";
-    render();
-    try {
-      if (!nativeSupported) {
-        try {
-          nativeSupported = (await nativeRequest("status")).supported;
-        } catch (error) {
-          if (location.protocol === "dsh-app:") throw new Error("\u63D2\u4EF6\u540E\u53F0\u5C1A\u672A\u52A0\u8F7D\u7CFB\u7EDF\u60AC\u6D6E\u7A97\u63A5\u53E3\uFF0C\u8BF7\u91CD\u542F DSH \u540E\u91CD\u8BD5\u3002");
-        }
-      }
-      if (nativeSupported) {
-        const data = snapshot();
-        const result = await nativeRequest("open", { snapshot: data });
-        nativeOpen = true;
-        snapshotVersion = JSON.stringify(data);
-        nativeRevision = result.revision;
-        if (disposed) {
-          void nativeRequest("close");
-          return;
-        }
-        setCollapsed(true);
-      } else if ("documentPictureInPicture" in window) {
-        await openPip();
-      } else throw new Error(deps.t("focusPopoutUnsupported"));
-    } catch (error) {
-      nativeError = `${deps.t("focusPopoutFailed")}\uFF1A${String(error.message)}`;
-    } finally {
-      nativeBusy = false;
-      if (!disposed) render();
-    }
-  }
-  async function openPip() {
-    if (pipWindow && !pipWindow.closed) {
-      pipWindow.focus();
-      return;
-    }
-    const pip = await window.documentPictureInPicture.requestWindow({ width: 280, height: 240 });
-    if (disposed) {
-      pip.close();
-      return;
-    }
-    pipWindow = pip;
-    for (const style of Array.from(document.querySelectorAll("style[data-fl-styles]"))) pip.document.head.appendChild(style.cloneNode(true));
-    pip.document.title = deps.t("focusBar");
-    pip.document.body.classList.add("fl-pip-body");
-    detachPipTheme = deps.getPlugin().theme.attach(pip.document.body);
-    pip.addEventListener("pagehide", () => {
-      if (pipWindow === pip) {
-        detachPipTheme?.();
-        detachPipTheme = null;
-        pipWindow = null;
-      }
-    }, { once: true });
-    renderPip();
-  }
-  function renderPip() {
-    if (!pipWindow || pipWindow.closed) return;
-    const body = pipWindow.document.body;
-    body.textContent = "";
-    const content = document.createElement("div");
-    const entries = shownEntries(todayEntries());
-    content.createDiv({ cls: "fl-pip-title", text: `${deps.t("focusBar")} \xB7 ${countLabel(entries)}` });
-    renderGroups(content.createDiv({ cls: "fl-pip-list" }), entries);
-    body.appendChild(pipWindow.document.adoptNode(content));
-  }
-  const resize = () => {
-    if (dragging) cancelDrag?.();
-    render();
-  };
-  const escape = (e) => {
-    if (e.key === "Escape" && !collapsed && root.contains(e.target)) {
-      e.stopPropagation();
-      setCollapsed(true);
-    }
-  };
-  const storage = (e) => {
-    if (e.key === COLLAPSE_KEY) collapsed = e.newValue !== "0";
-    else if (e.key === DOCK_KEY) dock = loadDock();
-    else if (e.key === PICKS_PREFIX + localDateKey2()) picks = loadPicks();
-    else return;
-    render();
-  };
-  window.addEventListener("resize", resize);
-  window.addEventListener("storage", storage);
-  root.addEventListener("keydown", escape);
-  const themeObserver = new MutationObserver(() => {
-    if (pipWindow || nativeOpen) render();
-  });
-  themeObserver.observe(document.body, { attributes: true, attributeFilter: ["data-ds-dark-theme", "class", "style", "data-dsh-skin"] });
-  themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["class", "style", "data-dsh-skin", "data-theme"] });
-  void deps.ensureBooted().then(async () => {
-    if (disposed) return;
-    const plugin = deps.getPlugin();
-    if (!plugin) return;
-    unsubs.push(plugin.stores.root.subscribe(render), plugin.stores.kanban.subscribe(render));
-    render();
-    try {
-      const state2 = await nativeRequest("status");
-      if (disposed) return;
-      nativeSupported = state2.supported;
-      nativeOpen = state2.open;
-      nativeRevision = state2.revision;
-      render();
-    } catch {
-    }
-    if (disposed) return;
-    pollTimer = window.setInterval(() => void pollNative(), 1e3);
-    minuteTimer = window.setInterval(() => {
-      const day = localDateKey2();
-      if (day !== pickDay) {
-        pickDay = day;
-        picks = loadPicks();
-        render();
-      }
-    }, 6e4);
-  }).catch((error) => console.warn("[feifan-life] focus boot failed", error));
-  return () => {
-    disposed = true;
-    cancelDrag?.();
-    cancelAnimationFrame(positionFrame);
-    unsubs.splice(0).forEach((unsub) => unsub());
-    window.clearInterval(pollTimer);
-    window.clearInterval(minuteTimer);
-    window.removeEventListener("resize", resize);
-    window.removeEventListener("storage", storage);
-    themeObserver.disconnect();
-    if (pipWindow && !pipWindow.closed) pipWindow.close();
-    detachPipTheme?.();
-    detachTheme?.();
-    requests.abort();
-    root.remove();
-  };
-}
-
 // shim/entry.ts
 var inject = ["slots", "locale", "layout"];
 var MANIFEST = {
@@ -12663,7 +11955,6 @@ var MANIFEST = {
 };
 var layout;
 var resolveMount = null;
-var focusBarDispose = null;
 var state = {
   overlay: null,
   stage: null,
@@ -12694,30 +11985,10 @@ var COPY = {
     failed: "\u975E\u51E1\u4EBA\u751F\u542F\u52A8\u5931\u8D25",
     retry: "\u91CD\u8BD5",
     apiMissing: "\u672A\u627E\u5230\u5BBF\u4E3B\u6587\u4EF6\u63A5\u53E3\uFF08/dsh-feifan-life/api\uFF09\u3002\u8BF7\u786E\u8BA4\u63D2\u4EF6\u5DF2\u5B89\u88C5\u5E76\u91CD\u8F7D\u9875\u9762\u3002",
-    focusRemaining: "\u5269\u4F59 {n} \u9879",
-    focusGroupCount: "{n} \u7EC4\u4EFB\u52A1",
-    focusPreviewHint: "\u70B9\u51FB\u540D\u79F0\u67E5\u770B\u4EFB\u52A1",
-    focusPickHint: "\u52FE\u9009\u8981\u5C55\u793A\u7684\u672A\u5B8C\u6210\u9879",
-    focusNoneSelected: "\u8FD8\u672A\u9009\u62E9\u8981\u60AC\u6D6E\u7684\u4EFB\u52A1\uFF0C\u70B9\u300C\u9009\u62E9\u300D\u6DFB\u52A0\u3002",
-    focusOpenTask: "\u67E5\u770B\u4EFB\u52A1",
-    focusRetry: "\u91CD\u8BD5",
-    focusPopoutFailed: "\u7CFB\u7EDF\u60AC\u6D6E\u7A97\u6253\u5F00\u5931\u8D25",
-    focusPopoutUnsupported: "\u5F53\u524D\u5E73\u53F0\u5C1A\u4E0D\u652F\u6301\u7CFB\u7EDF\u7F6E\u9876\u5C0F\u7A97\uFF1BmacOS \u684C\u9762\u7AEF\u53EF\u7528\u3002",
-    focusBar: "\u4ECA\u65E5\u805A\u7126",
-    focusExpand: "\u5C55\u5F00\u4ECA\u65E5\u805A\u7126",
-    focusCollapse: "\u6536\u8D77",
-    focusPopout: "\u60AC\u6D6E\u5230\u5176\u4ED6\u8F6F\u4EF6\u4E0A\u65B9",
     focusComplete: "\u5B8C\u6210",
     focusDone: "\u5DF2\u5B8C\u6210\uFF08\u53BB\u4EFB\u52A1\u9875\u53EF\u53D6\u6D88\uFF09",
     focusRemove: "\u79FB\u51FA\u4ECA\u65E5\u805A\u7126",
-    focusEmpty: "\u4ECA\u5929\u7684\u805A\u7126\u5DF2\u6E05\u7A7A\u3002\u53EF\u4EE5\u53BB\u4EFB\u52A1\u9875\u6DFB\u52A0\u65B0\u7684\u672A\u5B8C\u6210\u4EFB\u52A1\u3002",
-    focusDragHint: "\u53EF\u62D6\u52A8\uFF0C\u677E\u624B\u81EA\u52A8\u8D34\u8FB9",
-    focusPick: "\u9009\u62E9",
-    focusPickTitle: "\u9009\u62E9\u60AC\u6D6E\u7684\u805A\u7126",
-    focusPickDone: "\u5B8C\u6210",
-    focusPickGuide: "\u805A\u7126\u6709\u70B9\u591A\uFF1F\u70B9\u300C\u9009\u62E9\u300D\u6311\u51FA\u4ECA\u5929\u6700\u91CD\u8981\u7684\u51E0\u4EF6\uFF0C\u53EA\u8BA9\u5B83\u4EEC\u60AC\u6D6E",
-    focusPickOne: "\u5728\u60AC\u6D6E\u7A97\u663E\u793A",
-    focusUnpick: "\u4E0D\u5728\u60AC\u6D6E\u7A97\u663E\u793A"
+    focusPickGuide: "\u805A\u7126\u6709\u70B9\u591A\uFF1F\u70B9\u300C\u9009\u62E9\u300D\u6311\u51FA\u4ECA\u5929\u6700\u91CD\u8981\u7684\u51E0\u4EF6\uFF0C\u53EA\u8BA9\u5B83\u4EEC\u60AC\u6D6E"
   },
   en: {
     welcome: "Loading Feifan Life\u2026",
@@ -12733,30 +12004,10 @@ var COPY = {
     failed: "Feifan Life failed to start",
     retry: "Retry",
     apiMissing: "Host filesystem API missing (/dsh-feifan-life/api). Reinstall the plugin and reload the page.",
-    focusRemaining: "{n} remaining",
-    focusGroupCount: "{n} task groups",
-    focusPreviewHint: "Click a name to view its task",
-    focusPickHint: "Select unfinished items to display",
-    focusNoneSelected: "No items selected. Use Select to add tasks.",
-    focusOpenTask: "View task",
-    focusRetry: "Retry",
-    focusPopoutFailed: "Could not open floating window",
-    focusPopoutUnsupported: "System floating windows are available on macOS desktop.",
-    focusBar: "Today's focus",
-    focusExpand: "Expand today's focus",
-    focusCollapse: "Collapse",
-    focusPopout: "Pop out as always-on-top window",
     focusComplete: "Complete",
     focusDone: "Done (undo in task board)",
     focusRemove: "Remove from today's focus",
-    focusEmpty: "No unfinished focus. Pin another task from the task board.",
-    focusDragHint: "Drag to any edge",
-    focusPick: "Select",
-    focusPickTitle: "Pick what floats",
-    focusPickDone: "Done",
-    focusPickGuide: "Too many pins? Pick the few that matter today and float only those",
-    focusPickOne: "Show in floating card",
-    focusUnpick: "Hide from floating card"
+    focusPickGuide: "Too many pins? Pick the few that matter today and float only those"
   }
 };
 function t(key) {
@@ -13012,34 +12263,6 @@ function makeSlotComponent(React) {
     });
   };
 }
-function makeFocusSlotComponent(React) {
-  const ref = (host) => {
-    if (!host) {
-      focusBarDispose?.();
-      focusBarDispose = null;
-      return;
-    }
-    if (focusBarDispose) return;
-    focusBarDispose = mountFocusBar(host, {
-      ensureBooted: () => bootStores(),
-      getPlugin: () => state.plugin,
-      openTask: (taskId, subtaskId) => {
-        void openApp("tasks").then(() => {
-          const view = state.plugin?.activeView;
-          view?.revealFocusItem?.(taskId, subtaskId);
-        });
-      },
-      t: (key) => t(key)
-    });
-  };
-  return function FeifanLifeFocusSlot() {
-    return React.createElement("div", {
-      className: "fl-focus-slot",
-      "data-fl-slot": "feifan-life-focusbar",
-      ref
-    });
-  };
-}
 function makePanelIcon(React, props) {
   const size = props.size ?? 16;
   return React.createElement("span", {
@@ -13081,15 +12304,6 @@ function apply(ctx) {
     } catch (error) {
       console.warn("[feifan-life] launcher registration failed", error);
     }
-    const focusSlot = makeFocusSlotComponent(React);
-    try {
-      ctx.slots.inject(
-        "shell.overlay",
-        () => ctx.slots.register({ name: "shell.overlay", id: "feifan-life.focusbar", order: 55, label: () => t("focusBar") }, focusSlot)
-      );
-    } catch (error) {
-      console.warn("[feifan-life] focus bar registration failed", error);
-    }
   } else {
     console.error("[feifan-life] React is not reachable from the client module table");
   }
@@ -13127,8 +12341,6 @@ function apply(ctx) {
     state.booted = false;
     state.booting = null;
     state.indexed = false;
-    focusBarDispose?.();
-    focusBarDispose = null;
     document.querySelector("style[data-fl-styles]")?.remove();
     delete window.__dshFeifanLife;
   };

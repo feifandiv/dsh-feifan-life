@@ -180,39 +180,6 @@ try {
   assert.equal(await page.locator('#fl-overlay').getAttribute('data-fl-open'),'true');
   assert.equal(await newTask.evaluate(el=>document.activeElement===el),true);
   results.checks.push('Escape closes modal, restores focus, leaves workspace open');
-  // Focus uses the real shared stores; all mutations below target the temp data copy.
-  await page.evaluate(() => {
-    const p = window.__dshFeifanLife.plugin();
-    const task = p.stores.root.data.kanban.tasks.find(x => x.name === 'Codex 临时任务验收');
-    const now = new Date();
-    const date = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
-    return p.stores.root.mutate(d => { d.cmd.focusPins = [{ date, taskId: task.id }]; });
-  });
-  await page.waitForSelector('.fl-focus-ball');
-  assert.equal(await page.locator('.fl-focus-ball__num').innerText(), '1');
-  const ballBox = await page.locator('.fl-focus-ball').boundingBox();
-  await page.mouse.move(ballBox.x + 26, ballBox.y + 26);
-  await page.mouse.down();await page.mouse.move(30,ballBox.y+26,{steps:15});await page.mouse.up();
-  assert.equal(await page.locator('.fl-focus-card').count(),0);
-  await page.locator('.fl-focus-ball').click();await page.waitForSelector('.fl-focus-card');
-  assert.equal(await page.locator('.fl-focus-row__name').first().innerText(),'Codex 临时任务验收');
-  assert.equal(await page.locator('.fl-focus-row input[type=checkbox]').count(),0);
-  await page.locator('.fl-focus-card').getByRole('button',{name:'选择',exact:true}).click();
-  await page.locator('.fl-pick-toggle').click();
-  await page.locator('.fl-focus-card').getByRole('button',{name:'完成',exact:true}).click();
-  assert.equal(await page.locator('.fl-focus-row').count(),0);
-  await page.locator('.fl-focus-card').getByRole('button',{name:'选择',exact:true}).click();
-  await page.locator('.fl-pick-toggle').click();
-  await page.locator('.fl-focus-card').getByRole('button',{name:'完成',exact:true}).click();
-  await page.locator('.fl-focus-card').getByRole('button',{name:'收起',exact:true}).click();
-  await page.locator('.fl-focus-ball').click();await page.waitForSelector('.fl-focus-row__name');
-  await page.screenshot({animations:'disabled',path:path.join(qa,'focus-card.png')});
-  await page.locator('.fl-focus-row__name').click();
-  await page.waitForSelector('.cc-tab.active[data-tab="tasks"]');
-  await page.evaluate(() => window.__dshFeifanLife.plugin().stores.root.mutate(d => { d.cmd.focusPins = []; }));
-  await page.locator('.fl-focus-card').getByRole('button',{name:'收起',exact:true}).click();
-  assert.equal(await page.locator('.fl-focus-ball__num').innerText(),'0');
-  results.checks.push('focus shared stores: pending count, dock drag, click expand, empty selection persists, collapse/reopen, task navigation');
   for(let run=0;run<2;run++) {
     await page.locator('.notice-container').evaluateAll(nodes=>nodes.forEach(n=>n.remove()));
     await page.locator('[data-panel="tasks"]').getByRole('button',{name:'同步到知识库',exact:true}).click();

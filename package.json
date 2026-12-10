@@ -1,6 +1,6 @@
 {
   "name": "@fanfan4589/dsh-feifan-life",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "非凡人生个人版 for DSH：复用当前 Obsidian 插件的界面与业务逻辑，数据独立存储。",
   "type": "module",
   "license": "GPL-3.0-only",
@@ -28,9 +28,7 @@
     "icon.svg",
     "README.md",
     "LICENSE",
-    "CHANGELOG.md",
-    "native/*.swift",
-    "native/*.html"
+    "CHANGELOG.md"
   ],
   "scripts": {
     "build": "node build.mjs",

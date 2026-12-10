@@ -2,7 +2,14 @@
 
 All notable changes to this project will be documented here. Format follows [Keep a Changelog](https://keepachangelog.com/), versioning follows [SemVer](https://semver.org/).
 
+## [0.3.1] - 2026-11-30
+
+### Removed
+
+- 删除「今日聚焦」全局悬浮功能全部形态：悬浮球（可拖拽贴边）、聚焦卡片（预览/跳转/移除）、「选择」筛选，以及此前的「悬浮到其他软件上方」系统置顶窗（原生 macOS Swift 面板、Document Picture-in-Picture 回退、Host 端 `/focus-window` 路由）。任务行上的 🎯 钉选与面板内右栏「今日聚焦」保留不变。该功能于 0.3.0 引入，0.3.1 整体移除。
+
 ## [0.3.0] - 2026-11-23
+
 
 ### Added
 
